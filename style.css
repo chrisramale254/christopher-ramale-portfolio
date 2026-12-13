@@ -575,3 +575,105 @@ footer p {
         max-width: 260px;
     }
 }
+/* =================================
+   MOBILE RESPONSIVE IMPROVEMENTS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        padding: 15px 10px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 40px 15px;
+        text-align: center;
+    }
+
+    .hero img {
+        max-width: 180px;
+        height: auto;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons a {
+        width: 90%;
+        max-width: 280px;
+        text-align: center;
+    }
+
+    section {
+        padding: 35px 15px;
+    }
+
+    .info-card {
+        width: 100%;
+        margin-bottom: 18px;
+    }
+
+    .contact-info {
+        width: 100%;
+    }
+
+    .contact-info p {
+        overflow-wrap: anywhere;
+    }
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }
+
+    nav {
+        gap: 9px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero img {
+        max-width: 150px;
+    }
+
+    footer {
+        font-size: 12px;
+        padding: 15px 10px;
+        text-align: center;
+    }
+}
